@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Wallpaper Picker
+Comment=Choose a Hyprland wallpaper
+Exec=python3 /home/odin/.config/hypr/automations/wallpaper_picker.py
+Icon=image-x-generic
+Terminal=false
+Categories=Utility;
