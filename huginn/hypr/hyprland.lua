@@ -261,6 +261,7 @@ local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(launcher))
 hl.bind(secondMod .. " + SPACE", hl.dsp.exec_cmd(runner))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(fileManager))
+hl.bind(secondMod .. " + W", hl.dsp.exec_cmd("python3 $HOME/.config/hypr/automations/wallpaper_picker.py"))
 
 
 -- Screenshot a window
@@ -370,4 +371,11 @@ hl.window_rule({
 
     move  = "20 monitor_h-120",
     float = true,
+})
+
+hl.window_rule({
+    name   = "wallpaper-picker-float",
+    match  = { class = "^local%.wallpaper%.Picker$" },
+    float  = true,
+    center = true,
 })
